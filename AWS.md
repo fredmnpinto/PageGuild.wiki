@@ -11,9 +11,9 @@
 ## Conectar à BD
 - HOST: 54.171.101.244
 - PORT: 5432
-- DB_NAME: pageguild
-- USER_NAME: pageguild_adm
-- USER_PASS: p4g3gu1ld
+- DB_NAME: ---
+- USER_NAME: ---
+- USER_PASS: ---
 
 # Configuração
 ## Configurar a base de dados no servidor para aceitar ligações externas, feitas pelo ssh
