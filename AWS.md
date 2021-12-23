@@ -2,13 +2,13 @@
 ## Senhas do servidor:
 - ...
 
-## Conectar SSH:
+## Conectar SSH
 - user:	ubuntu
 - host:	54.171.101.244
 - port:	22
 - key:	pageguild_key.pem
 
-## Conectar à BD:
+## Conectar à BD
 - HOST: 54.171.101.244
 - PORT: 5432
 - DB_NAME: pageguild
@@ -16,7 +16,7 @@
 - USER_PASS: p4g3gu1ld
 
 # Configuração
-## Configurar a base de dados no servidor para aceitar ligações externas, feitas pelo ssh:
+## Configurar a base de dados no servidor para aceitar ligações externas, feitas pelo ssh
 
 - Encontrar o arquivo de configuração do postgres. No nosso caso, como usamos ubuntu, estava em /etc/postgresql/12/main/.
   ```
@@ -30,12 +30,12 @@
   ```
      listen_addresses = ‘*’
   ```
-- Alterar no arquivo pg_hba.conf: adicionar ao fim do ficheiro:
+- Alterar no arquivo pg_hba.conf: adicionar ao fim do ficheiro
   ```
      host	all	 all	 0.0.0.0/0	 md5
      host	all	 all	 ::/0		 md5
   ```
-- Reinciar o postgres:
+- Reinciar o postgres
   ```bash
    sudo service postgresql restart
   ```
